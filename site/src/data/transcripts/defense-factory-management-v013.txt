@@ -1,0 +1,26 @@
+Defense Factory is one calm page for cloud security work.
+A notice comes in. The page shows the affected servers, asks one person to approve, runs the fix, checks again, and keeps the proof.
+Everything on screen is sample data with invented servers. Nothing talks to a real account.
+Since the last film, the page has grown up. Start here shows the whole path in four steps.
+What came in. What needs action. Ask for approval. Install and prove.
+Today walks the same steps on one page: pick, decide, bundle, approve and prove, then a summary.
+A scanner finding now reads like a notice: which servers need a fix, and which scanner said so.
+The page also shows the scanner's own total, reads the scan page by page, and says how many findings it did not read.
+One approved fix closes one finding. Scan again, and that group is gone, while the other groups stay the same.
+Container images are checked by two scanners: Trivy, and Amazon Inspector.
+Each image gets one proposed fix. A rebuilt image counts as better only with fewer critical and high findings, and nothing new.
+An image that could not be scanned is never called clean.
+On the Patching page, every missing patch gets a call: Patch now, Plan, or Defer.
+Each call shows its evidence: the CISA list of flaws that attackers are using, and the EPSS score, with the date it was read.
+The Patch now rows are grouped into a proposed restart plan, by account and by whether a restart is needed. It is a plan, not measured downtime saved.
+A deferral is a recorded wait, never a sign of safety. It expires, and the row opens again when the day passes or the evidence changes.
+For a missing patch, a person can also look at where the flawed service listens: the port, and whether it listens on all addresses.
+It reads only the server's own socket table. It never says reachable, safe or exploitable.
+One page reads two accounts side by side. Each change is approved in that account's own console.
+A bridge that does not answer shows Not checked, never green.
+A critical fix needs two people. The Executor asks. An Approver who did not ask decides.
+The second person can say no. A declined fix reads Declined, and nothing changes.
+Every step lands in the audit record: what happened, when, and who did it.
+The Audit page can also read one proof receipt from the Pentest Factory. It is context, never a call.
+Safe by default. Sample mode talks to nothing. Lab mode stays in a personal lab. A person approves every change.
+Defense Factory: calm, checked, and never more sure than the proof.
