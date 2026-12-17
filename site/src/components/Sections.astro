@@ -28,7 +28,7 @@ const sections = (data as any).sections as { id: string; name: string; blurb: st
       ))}
       {s.decks.map((d) => (
         <li class="vs-card">
-          <a href={url(d.file)} aria-label={d.title}>
+          <a href={d.file.startsWith("http") ? d.file : url(d.file)} aria-label={d.title}>
             <div class="vs-thumb">
               <img src={url(`frames/${d.frame}`)} alt="" loading="lazy" width="640" height="360" />
               <span class="vs-dur">Deck</span>
