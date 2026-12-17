@@ -39,6 +39,7 @@ const words = transcript(v);
     <span class="vs-tag">{mmss(v.durationSec)}</span>
     <span class="vs-tag">{v.width}×{v.height}</span>
     <span class="vs-tag">{looks[v.look]}</span>
+    {v.silent && <span class="vs-tag vs-silent">Silent · web GUI</span>}
     <span class="vs-tag">{niceDate(v.date)}</span>
   </div>
 

@@ -22,6 +22,7 @@ const sections = (data as any).sections as { id: string; name: string; blurb: st
               <div class="vs-meta"><span>Film</span><span>{niceDate(v!.date)}</span></div>
               <h3>{v!.title}</h3>
               <p>{v!.summary}</p>
+              {v!.silent && <div class="vs-tags"><span class="vs-tag vs-silent">Silent · web GUI</span></div>}
             </div>
           </a>
         </li>
@@ -31,10 +32,10 @@ const sections = (data as any).sections as { id: string; name: string; blurb: st
           <a href={d.file.startsWith("http") ? d.file : url(d.file)} aria-label={d.title}>
             <div class="vs-thumb">
               <img src={url(`frames/${d.frame}`)} alt="" loading="lazy" width="640" height="360" />
-              <span class="vs-dur">Deck</span>
+              <span class="vs-dur">{d.file.startsWith("http") ? "Open" : "Deck"}</span>
             </div>
             <div class="vs-body">
-              <div class="vs-meta"><span>One-page HTML deck</span></div>
+              <div class="vs-meta"><span>{d.file.startsWith("http") ? "Web app" : "One-page HTML deck"}</span></div>
               <h3>{d.title}</h3>
               <p>{d.note}</p>
             </div>
