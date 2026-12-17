@@ -56,6 +56,7 @@ const famCount = (id: string) => videos.filter((v) => v.family === id).length;
               <div class="vs-tags">
                 <span class="vs-tag">{v.revision}</span>
                 <span class="vs-tag">{looks[v.look]}</span>
+                {v.silent && <span class="vs-tag vs-silent">Silent · web GUI</span>}
                 {repo?.url && <span class="vs-tag vs-repo">⌥ {repo.name}</span>}
               </div>
             </div>

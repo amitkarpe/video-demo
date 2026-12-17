@@ -12,6 +12,7 @@
   --fam-awsops: #6366f1;
   --fam-nextflow: #10b981;
   --fam-pentest: #ef4444;
+  --fam-pentest-lab: #0ea5e9;
 }
 :root[data-theme='light'] {
   --sl-color-accent-low: #ccfbf1;
@@ -73,6 +74,8 @@
 .vs-fam-awsops { --fam: var(--fam-awsops); }
 .vs-fam-nextflow { --fam: var(--fam-nextflow); color: #032016; }
 .vs-fam-pentest { --fam: var(--fam-pentest); }
+.vs-fam-pentest-lab { --fam: var(--fam-pentest-lab); color: #00151f; }
+.vs-tag.vs-silent { border-color: var(--fam-pentest-lab); color: var(--fam-pentest-lab); font-weight: 600; }
 .vs-empty { color: var(--sl-color-gray-3); }
 
 /* video page */
