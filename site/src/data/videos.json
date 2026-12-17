@@ -709,62 +709,6 @@
   {
    "public": true,
    "current": true,
-   "width": 1280,
-   "height": 822,
-   "made": "video-demo",
-   "look": "screen-demo",
-   "slug": "pentest-lab-demo-v01",
-   "title": "Pentest Training Lab — Prove, Patch, Re-scan",
-   "revision": "Release demo, v0.1",
-   "status": "Current",
-   "summary": "The lab end to end: pick a vulnerable practice target, let the engine prove the finding, apply the patch, and re-scan to prove the fix. Every shown run passes a provenance check and a negative re-scan.",
-   "repo": "pentest-lab",
-   "repos": [
-    "pentest-lab",
-    "pentest-gui"
-   ],
-   "family": "pentest-lab",
-   "date": "2026-11-27",
-   "durationSec": 240.0,
-   "release": "https://github.com/mytestlab123/pentest-lab/releases/tag/films-v1",
-   "mp4": "https://github.com/mytestlab123/pentest-lab/releases/download/films-v1/lab-demo-v0.1-4min.mp4",
-   "series": "pentest-lab",
-   "order": 2,
-   "short": "Lab demo v0.1",
-   "notes": "Recorded from the real lab. Silent.",
-   "silent": true
-  },
-  {
-   "public": true,
-   "current": true,
-   "width": 1280,
-   "height": 800,
-   "made": "video-demo",
-   "look": "screen-demo",
-   "slug": "pentest-lab-gui-tour",
-   "title": "Pentest Training Lab — GUI Tour for a First-Timer",
-   "revision": "GUI tour, 60 s",
-   "status": "Current",
-   "summary": "A junior's view of the lab GUI: the wizard, the lesson pages with the real vulnerable and fixed pair, the X-ray deep dive and the quiz cards.",
-   "repo": "pentest-gui",
-   "repos": [
-    "pentest-lab",
-    "pentest-gui"
-   ],
-   "family": "pentest-lab",
-   "date": "2026-11-28",
-   "durationSec": 56.6,
-   "release": "https://github.com/mytestlab123/pentest-lab/releases/tag/films-v1",
-   "mp4": "https://github.com/mytestlab123/pentest-lab/releases/download/films-v1/gui-tour-60s.mp4",
-   "series": "pentest-lab",
-   "order": 3,
-   "short": "GUI tour",
-   "notes": "Silent, with burned-in captions.",
-   "silent": true
-  },
-  {
-   "public": true,
-   "current": true,
    "width": 1920,
    "height": 1080,
    "made": "video-factory",
@@ -827,9 +771,7 @@
    "films": [
     "pentest-lab-training-inside-the-lab",
     "pentest-lab-training-app-tour",
-    "pentest-lab-how-artex-works",
-    "pentest-lab-demo-v01",
-    "pentest-lab-gui-tour"
+    "pentest-lab-how-artex-works"
    ],
    "decks": [
     {
