@@ -761,14 +761,72 @@
    "short": "GUI tour",
    "notes": "Silent, with burned-in captions.",
    "silent": true
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1920,
+   "height": 1080,
+   "made": "video-factory",
+   "look": "explainer-2d",
+   "slug": "pentest-lab-training-inside-the-lab",
+   "title": "Inside the ARTEX Training Lab — Real Bugs, Safely",
+   "revision": "Training film, 4:31",
+   "status": "Current",
+   "summary": "Start here. What the lab is: 24 real products in 7 categories, the prove, patch and re-scan cycle, why it is safe, where the AI sits, and one real bug (Apache Solr) from start to finish. No attack steps are shown.",
+   "repo": "pentest-lab",
+   "repos": [
+    "pentest-lab",
+    "pentest-gui"
+   ],
+   "family": "pentest-lab",
+   "date": "2026-12-17",
+   "durationSec": 271.5,
+   "bytes": 30540502,
+   "release": "https://github.com/amitkarpe/video-demo/releases/tag/film-pentest-lab-inside-the-artex-lab",
+   "mp4": "https://github.com/amitkarpe/video-demo/releases/download/film-pentest-lab-inside-the-artex-lab/pentest-lab-1-inside-the-artex-lab.mp4",
+   "series": "pentest-lab",
+   "order": 9,
+   "short": "Inside the lab",
+   "notes": "AI narration (local voice). Explains the lab and the app; shows no attack steps."
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1920,
+   "height": 1080,
+   "made": "video-factory",
+   "look": "explainer-2d",
+   "slug": "pentest-lab-training-app-tour",
+   "title": "The Lab App — A Guided Tour for Juniors, Reviewers and Managers",
+   "revision": "Training film, 4:46",
+   "status": "Current",
+   "summary": "How to use the lab web app: the Runs page, the Start a run wizard, the progress strip, the map, the five phases, the red dot, the Evidence panel, NEGATIVE = fixed, X-ray, Patch day, Quiz cards and the learning paths. No attack steps are shown.",
+   "repo": "pentest-lab",
+   "repos": [
+    "pentest-lab",
+    "pentest-gui"
+   ],
+   "family": "pentest-lab",
+   "date": "2026-12-17",
+   "durationSec": 286.4,
+   "bytes": 35564884,
+   "release": "https://github.com/amitkarpe/video-demo/releases/tag/film-pentest-lab-app-guided-tour",
+   "mp4": "https://github.com/amitkarpe/video-demo/releases/download/film-pentest-lab-app-guided-tour/pentest-lab-2-the-lab-app-guided-tour.mp4",
+   "series": "pentest-lab",
+   "order": 10,
+   "short": "The app tour",
+   "notes": "AI narration (local voice). Explains the lab and the app; shows no attack steps."
   }
  ],
  "sections": [
   {
    "id": "pentest-training-lab",
    "name": "Pentest training lab — ARTEX",
-   "blurb": "A closed lab that teaches defenders how attacks work. Architecture: an AI pentest engine (ARTEX, a frozen copy) proves a real, public CVE in a Docker practice target, we patch it, and a re-scan proves the fix. 6 categories, 23 targets, a GUI wizard for engineers and interns. Open source; anyone can host it on GitHub Pages.",
+   "blurb": "A closed lab that teaches defenders how attacks work. Architecture: an AI pentest engine (ARTEX, a frozen copy) proves a real, public CVE in a Docker practice target, we patch it, and a re-scan proves the fix. 7 categories, 24 products, 27 curated cycles, a GUI wizard for engineers and interns. Open source; anyone can host it on GitHub Pages.",
    "films": [
+    "pentest-lab-training-inside-the-lab",
+    "pentest-lab-training-app-tour",
     "pentest-lab-how-artex-works",
     "pentest-lab-demo-v01",
     "pentest-lab-gui-tour"
