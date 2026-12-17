@@ -30,6 +30,16 @@
    "name": "PenTest platform (PF)",
    "url": "https://github.com/kcloud1/PenTest",
    "visibility": "private"
+  },
+  "pentest-lab": {
+   "name": "Pentest training lab (ARTEX)",
+   "url": "https://github.com/mytestlab123/pentest-lab",
+   "visibility": "public"
+  },
+  "pentest-gui": {
+   "name": "Pentest training lab GUI",
+   "url": "https://github.com/mytestlab123/pentest-gui",
+   "visibility": "public"
   }
  },
  "families": [
@@ -59,7 +69,8 @@
   "island-3d": "Island world 3D (Three.js)",
   "cinematic-night": "Cinematic night",
   "swiss-grid": "Swiss grid (native HyperFrames)",
-  "screen-demo": "Screen demo (the real page, recorded)"
+  "screen-demo": "Screen demo (the real page, recorded)",
+  "explainer-2d": "2D explainer (narrated)"
  },
  "videos": [
   {
@@ -662,9 +673,241 @@
    "notes": "AI narration. Sample data: invented servers and invented first names. The scan totals in the third chapter come from the v0.10.0 release notes. Replaces the v0.5.0 introduction and training films.",
    "short": "DF Update",
    "transcript": "src/data/transcripts/defense-factory-management-v013.txt"
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1920,
+   "height": 1080,
+   "made": "video-factory",
+   "look": "explainer-2d",
+   "slug": "pentest-lab-how-artex-works",
+   "title": "How ARTEX Works — the AI Pentest Engine in a Sealed Lab",
+   "revision": "Explainer",
+   "status": "Current",
+   "summary": "Start here. How the AI pentest engine reads a target, picks a check, proves a finding and writes it up, and how the lab keeps it sealed: a frozen engine copy, a local-only console and practice targets in Docker. No attack steps are shown.",
+   "repo": "pentest-lab",
+   "repos": [
+    "pentest-lab",
+    "pentest-gui"
+   ],
+   "family": "pentest",
+   "date": "2026-11-30",
+   "durationSec": 129.0,
+   "release": "https://github.com/mytestlab123/pentest-lab/releases/tag/films-v1",
+   "mp4": "https://github.com/mytestlab123/pentest-lab/releases/download/films-v1/how-artex-works-2min.mp4",
+   "series": "pentest-lab",
+   "order": 1,
+   "short": "How ARTEX works",
+   "notes": "AI narration (local voice). Explains the architecture; shows no exploit steps."
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1280,
+   "height": 822,
+   "made": "video-demo",
+   "look": "screen-demo",
+   "slug": "pentest-lab-demo-v01",
+   "title": "Pentest Training Lab — Prove, Patch, Re-scan",
+   "revision": "Release demo, v0.1",
+   "status": "Current",
+   "summary": "The lab end to end: pick a vulnerable practice target, let the engine prove the finding, apply the patch, and re-scan to prove the fix. Every shown run passes a provenance check and a negative re-scan.",
+   "repo": "pentest-lab",
+   "repos": [
+    "pentest-lab",
+    "pentest-gui"
+   ],
+   "family": "pentest",
+   "date": "2026-11-27",
+   "durationSec": 240.0,
+   "release": "https://github.com/mytestlab123/pentest-lab/releases/tag/films-v1",
+   "mp4": "https://github.com/mytestlab123/pentest-lab/releases/download/films-v1/lab-demo-v0.1-4min.mp4",
+   "series": "pentest-lab",
+   "order": 2,
+   "short": "Lab demo v0.1",
+   "notes": "Recorded from the real lab. Silent."
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1280,
+   "height": 800,
+   "made": "video-demo",
+   "look": "screen-demo",
+   "slug": "pentest-lab-gui-tour",
+   "title": "Pentest Training Lab — GUI Tour for a First-Timer",
+   "revision": "GUI tour, 60 s",
+   "status": "Current",
+   "summary": "A junior's view of the lab GUI: the wizard, the lesson pages with the real vulnerable and fixed pair, the X-ray deep dive and the quiz cards.",
+   "repo": "pentest-gui",
+   "repos": [
+    "pentest-lab",
+    "pentest-gui"
+   ],
+   "family": "pentest",
+   "date": "2026-11-28",
+   "durationSec": 56.6,
+   "release": "https://github.com/mytestlab123/pentest-lab/releases/tag/films-v1",
+   "mp4": "https://github.com/mytestlab123/pentest-lab/releases/download/films-v1/gui-tour-60s.mp4",
+   "series": "pentest-lab",
+   "order": 3,
+   "short": "GUI tour",
+   "notes": "Silent, with burned-in captions."
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1440,
+   "height": 900,
+   "made": "video-demo",
+   "look": "screen-demo",
+   "slug": "pentest-lab-lens-xray-react",
+   "title": "GUI Experiment — X-ray lens",
+   "revision": "GUI experiment, 30 s",
+   "status": "Current",
+   "summary": "See inside one run: each step of the attack-and-fix story drawn as layers you can pause. One of five style experiments played on the same real lab run.",
+   "repo": "pentest-gui",
+   "repos": [
+    "pentest-lab",
+    "pentest-gui"
+   ],
+   "family": "pentest",
+   "date": "2026-11-27",
+   "durationSec": 34.2,
+   "release": "https://github.com/mytestlab123/pentest-lab/releases/tag/films-v1",
+   "mp4": "https://github.com/mytestlab123/pentest-lab/releases/download/films-v1/lens-xray-react-30s.mp4",
+   "series": "pentest-lab",
+   "order": 4,
+   "short": "X-ray lens",
+   "notes": "Silent screen recording of a GUI experiment."
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1440,
+   "height": 900,
+   "made": "video-demo",
+   "look": "screen-demo",
+   "slug": "pentest-lab-lens-cinema-three",
+   "title": "GUI Experiment — Cinema lens (3D)",
+   "revision": "GUI experiment, 30 s",
+   "status": "Current",
+   "summary": "The same run as a short 3D film scene. One of five style experiments played on the same real lab run.",
+   "repo": "pentest-gui",
+   "repos": [
+    "pentest-lab",
+    "pentest-gui"
+   ],
+   "family": "pentest",
+   "date": "2026-11-27",
+   "durationSec": 37.5,
+   "release": "https://github.com/mytestlab123/pentest-lab/releases/tag/films-v1",
+   "mp4": "https://github.com/mytestlab123/pentest-lab/releases/download/films-v1/lens-cinema-three-30s.mp4",
+   "series": "pentest-lab",
+   "order": 5,
+   "short": "Cinema lens (3D)",
+   "notes": "Silent screen recording of a GUI experiment."
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1440,
+   "height": 900,
+   "made": "video-demo",
+   "look": "screen-demo",
+   "slug": "pentest-lab-lens-arena-svelte",
+   "title": "GUI Experiment — Arena lens",
+   "revision": "GUI experiment, 30 s",
+   "status": "Current",
+   "summary": "The run as a match between attacker and defender moves. One of five style experiments played on the same real lab run.",
+   "repo": "pentest-gui",
+   "repos": [
+    "pentest-lab",
+    "pentest-gui"
+   ],
+   "family": "pentest",
+   "date": "2026-11-27",
+   "durationSec": 31.5,
+   "release": "https://github.com/mytestlab123/pentest-lab/releases/tag/films-v1",
+   "mp4": "https://github.com/mytestlab123/pentest-lab/releases/download/films-v1/lens-arena-svelte-30s.mp4",
+   "series": "pentest-lab",
+   "order": 6,
+   "short": "Arena lens",
+   "notes": "Silent screen recording of a GUI experiment."
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1440,
+   "height": 900,
+   "made": "video-demo",
+   "look": "screen-demo",
+   "slug": "pentest-lab-lens-game-quest",
+   "title": "GUI Experiment — Quest lens",
+   "revision": "GUI experiment, 30 s",
+   "status": "Current",
+   "summary": "The run as a game quest with levels, made for learners who learn from games. One of five style experiments played on the same real lab run.",
+   "repo": "pentest-gui",
+   "repos": [
+    "pentest-lab",
+    "pentest-gui"
+   ],
+   "family": "pentest",
+   "date": "2026-11-27",
+   "durationSec": 35.4,
+   "release": "https://github.com/mytestlab123/pentest-lab/releases/tag/films-v1",
+   "mp4": "https://github.com/mytestlab123/pentest-lab/releases/download/films-v1/lens-game-quest-30s.mp4",
+   "series": "pentest-lab",
+   "order": 7,
+   "short": "Quest lens",
+   "notes": "Silent screen recording of a GUI experiment."
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1440,
+   "height": 900,
+   "made": "video-demo",
+   "look": "screen-demo",
+   "slug": "pentest-lab-lens-story-book",
+   "title": "GUI Experiment — Story-book lens",
+   "revision": "GUI experiment, 30 s",
+   "status": "Current",
+   "summary": "The run as a picture book: one plain-English page per step. One of five style experiments played on the same real lab run.",
+   "repo": "pentest-gui",
+   "repos": [
+    "pentest-lab",
+    "pentest-gui"
+   ],
+   "family": "pentest",
+   "date": "2026-11-27",
+   "durationSec": 30.3,
+   "release": "https://github.com/mytestlab123/pentest-lab/releases/tag/films-v1",
+   "mp4": "https://github.com/mytestlab123/pentest-lab/releases/download/films-v1/lens-story-book-30s.mp4",
+   "series": "pentest-lab",
+   "order": 8,
+   "short": "Story-book lens",
+   "notes": "Silent screen recording of a GUI experiment."
   }
  ],
  "sections": [
+  {
+   "id": "pentest-training-lab",
+   "name": "Pentest training lab — ARTEX",
+   "blurb": "A closed lab that teaches defenders how attacks work. Architecture: an AI pentest engine (ARTEX, a frozen copy) proves a real, public CVE in a Docker practice target, we patch it, and a re-scan proves the fix. 6 categories, 23 targets, a GUI wizard for engineers and interns. Open source; anyone can host it on GitHub Pages.",
+   "films": [
+    "pentest-lab-how-artex-works",
+    "pentest-lab-demo-v01",
+    "pentest-lab-gui-tour",
+    "pentest-lab-lens-xray-react",
+    "pentest-lab-lens-cinema-three",
+    "pentest-lab-lens-arena-svelte",
+    "pentest-lab-lens-game-quest",
+    "pentest-lab-lens-story-book"
+   ],
+   "decks": []
+  },
   {
    "id": "pentest-factory",
    "name": "PenTest Factory",
