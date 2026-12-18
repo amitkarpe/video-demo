@@ -871,6 +871,62 @@
    "short": "The eval loop",
    "notes": "AI narration (local voice). Series: AI-agentic pentesting for red and blue teams. Authorized research, isolated lab, synthetic data. Shows no attack steps.",
    "transcript": "src/data/transcripts/pentest-lab-agentic-training-p7.txt"
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1920,
+   "height": 1080,
+   "made": "video-factory",
+   "look": "explainer-2d",
+   "slug": "pentest-lab-agentic-training-p1",
+   "title": "Part 1: Rules of Engagement and Disclosure",
+   "revision": "Training film, 4:38",
+   "status": "Current",
+   "summary": "Authorization first: six written rules of engagement, the industry frame (PTES), how a bug reaches the maintainer, and honest labels (candidate, fixed, CVE). No attack steps are shown.",
+   "repo": "pentest-lab",
+   "repos": [
+    "pentest-lab"
+   ],
+   "family": "pentest-lab",
+   "date": "2026-12-18",
+   "durationSec": 277.6,
+   "bytes": 13744442,
+   "release": "https://github.com/amitkarpe/video-demo/releases/tag/film-pentest-agentic-training-p1",
+   "mp4": "https://github.com/amitkarpe/video-demo/releases/download/film-pentest-agentic-training-p1/agentic-training-p1.mp4",
+   "series": "agentic-training",
+   "order": 1,
+   "short": "Rules and disclosure",
+   "transcript": "src/data/transcripts/pentest-lab-agentic-training-p1.txt",
+   "notes": "AI narration (local voice). Series: AI-agentic pentesting for red and blue teams. Authorized research, isolated lab, synthetic data. Shows no attack steps."
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1920,
+   "height": 1080,
+   "made": "video-factory",
+   "look": "explainer-2d",
+   "slug": "pentest-lab-agentic-training-p4",
+   "title": "Part 4: Discovery Methodology",
+   "revision": "Training film, 3:48",
+   "status": "Current",
+   "summary": "How we find bugs worth proving: a source audit then a live-lab check, source to sink, the four-proof standard, an honest result about what the engine alone found, and what we did not claim. No attack steps are shown.",
+   "repo": "pentest-lab",
+   "repos": [
+    "pentest-lab"
+   ],
+   "family": "pentest-lab",
+   "date": "2026-12-18",
+   "durationSec": 227.7,
+   "bytes": 11242746,
+   "release": "https://github.com/amitkarpe/video-demo/releases/tag/film-pentest-agentic-training-p4",
+   "mp4": "https://github.com/amitkarpe/video-demo/releases/download/film-pentest-agentic-training-p4/agentic-training-p4.mp4",
+   "series": "agentic-training",
+   "order": 4,
+   "short": "Discovery",
+   "transcript": "src/data/transcripts/pentest-lab-agentic-training-p4.txt",
+   "notes": "AI narration (local voice). Series: AI-agentic pentesting for red and blue teams. Authorized research, isolated lab, synthetic data. Shows no attack steps."
   }
  ],
  "sections": [
@@ -897,8 +953,10 @@
    "name": "AI-agentic pentesting for red and blue teams",
    "blurb": "A training series for defenders and engineers: how AI-agentic pentesting works, how to prove a finding, and how to defend and measure. Authorized research in an isolated lab with synthetic data. No attack steps are shown.",
    "films": [
+    "pentest-lab-agentic-training-p1",
     "pentest-lab-agentic-training-p2",
     "pentest-lab-agentic-training-p3",
+    "pentest-lab-agentic-training-p4",
     "pentest-lab-agentic-training-p6",
     "pentest-lab-agentic-training-p7"
    ],
