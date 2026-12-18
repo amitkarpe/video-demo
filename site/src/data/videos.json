@@ -761,6 +761,116 @@
    "order": 10,
    "short": "The app tour",
    "notes": "AI narration (local voice). Explains the lab and the app; shows no attack steps."
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1920,
+   "height": 1080,
+   "made": "video-factory",
+   "look": "explainer-2d",
+   "slug": "pentest-lab-agentic-training-p2",
+   "title": "Part 2: Two Engines, One Team",
+   "revision": "Training film, 4:02",
+   "status": "Current",
+   "summary": "How an AI agent runs a pentest and who built what: a public engine, a discovery pipeline, and the harness around them. The agent loop, why raw output is not evidence, and four containment locks. No attack steps are shown.",
+   "repo": "pentest-lab",
+   "repos": [
+    "pentest-lab"
+   ],
+   "family": "pentest-lab",
+   "date": "2026-12-18",
+   "durationSec": 241.5,
+   "bytes": 11572023,
+   "release": "https://github.com/amitkarpe/video-demo/releases/tag/film-pentest-agentic-training-p2",
+   "mp4": "https://github.com/amitkarpe/video-demo/releases/download/film-pentest-agentic-training-p2/agentic-training-p2.mp4",
+   "series": "agentic-training",
+   "order": 2,
+   "short": "Two engines, one team",
+   "notes": "AI narration (local voice). Series: AI-agentic pentesting for red and blue teams. Authorized research, isolated lab, synthetic data. Shows no attack steps."
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1920,
+   "height": 1080,
+   "made": "video-factory",
+   "look": "explainer-2d",
+   "slug": "pentest-lab-agentic-training-p3",
+   "title": "Part 3: The Proof Gate (Differential Verification)",
+   "revision": "Training film, 3:51",
+   "status": "Current",
+   "summary": "A fix is a test. The same check runs on the vulnerable build and on its patched twin, and a finding ships only if it flips from yes to no. Measured on known lab bugs: false critical claims 1 to 0, recall unchanged. No attack steps are shown.",
+   "repo": "pentest-lab",
+   "repos": [
+    "pentest-lab"
+   ],
+   "family": "pentest-lab",
+   "date": "2026-12-18",
+   "durationSec": 230.9,
+   "bytes": 11191261,
+   "release": "https://github.com/amitkarpe/video-demo/releases/tag/film-pentest-agentic-training-p3",
+   "mp4": "https://github.com/amitkarpe/video-demo/releases/download/film-pentest-agentic-training-p3/agentic-training-p3.mp4",
+   "series": "agentic-training",
+   "order": 3,
+   "short": "The proof gate",
+   "notes": "AI narration (local voice). Series: AI-agentic pentesting for red and blue teams. Authorized research, isolated lab, synthetic data. Shows no attack steps."
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1920,
+   "height": 1080,
+   "made": "video-factory",
+   "look": "explainer-2d",
+   "slug": "pentest-lab-agentic-training-p6",
+   "title": "Part 6: Defending in the Age of Agentic Security Tools",
+   "revision": "Training film, 4:26",
+   "status": "Current",
+   "summary": "Defender lessons: assume faster exploitation, read automated-traffic signals as patterns not proof, layer your controls, patch in days, and run the gate and regression tests on your own staging. No attack steps are shown.",
+   "repo": "pentest-lab",
+   "repos": [
+    "pentest-lab"
+   ],
+   "family": "pentest-lab",
+   "date": "2026-12-18",
+   "durationSec": 265.7,
+   "bytes": 29764015,
+   "release": "https://github.com/amitkarpe/video-demo/releases/tag/film-pentest-agentic-training-p6",
+   "mp4": "https://github.com/amitkarpe/video-demo/releases/download/film-pentest-agentic-training-p6/agentic-training-p6.mp4",
+   "series": "agentic-training",
+   "order": 6,
+   "short": "Defending",
+   "notes": "AI narration (local voice). Series: AI-agentic pentesting for red and blue teams. Authorized research, isolated lab, synthetic data. Shows no attack steps.",
+   "transcript": "src/data/transcripts/pentest-lab-agentic-training-p6.txt"
+  },
+  {
+   "public": true,
+   "current": true,
+   "width": 1920,
+   "height": 1080,
+   "made": "video-factory",
+   "look": "explainer-2d",
+   "slug": "pentest-lab-agentic-training-p7",
+   "title": "Part 7: Engineering the AI Like Software, the Eval Loop",
+   "revision": "Training film, 4:29",
+   "status": "Current",
+   "summary": "How to trust an AI security tool with numbers: measure, change one thing, measure again. Judge noise, a caught regression (89% to 78% to 97%), the re-run rule, and an honest list of what is not met. No attack steps are shown.",
+   "repo": "pentest-lab",
+   "repos": [
+    "pentest-lab"
+   ],
+   "family": "pentest-lab",
+   "date": "2026-12-18",
+   "durationSec": 269.4,
+   "bytes": 31297909,
+   "release": "https://github.com/amitkarpe/video-demo/releases/tag/film-pentest-agentic-training-p7",
+   "mp4": "https://github.com/amitkarpe/video-demo/releases/download/film-pentest-agentic-training-p7/agentic-training-p7.mp4",
+   "series": "agentic-training",
+   "order": 7,
+   "short": "The eval loop",
+   "notes": "AI narration (local voice). Series: AI-agentic pentesting for red and blue teams. Authorized research, isolated lab, synthetic data. Shows no attack steps.",
+   "transcript": "src/data/transcripts/pentest-lab-agentic-training-p7.txt"
   }
  ],
  "sections": [
@@ -780,6 +890,17 @@
      "frame": "gui-pentest-lab-pages.jpg",
      "note": "The real GUI in your browser: the wizard, recorded runs with their lessons, the X-ray, the lenses and the team tour. Saved runs only; a live run needs the lab."
     }
+   ]
+  },
+  {
+   "id": "agentic-pentest-training",
+   "name": "AI-agentic pentesting for red and blue teams",
+   "blurb": "A training series for defenders and engineers: how AI-agentic pentesting works, how to prove a finding, and how to defend and measure. Authorized research in an isolated lab with synthetic data. No attack steps are shown.",
+   "films": [
+    "pentest-lab-agentic-training-p2",
+    "pentest-lab-agentic-training-p3",
+    "pentest-lab-agentic-training-p6",
+    "pentest-lab-agentic-training-p7"
    ]
   },
   {
